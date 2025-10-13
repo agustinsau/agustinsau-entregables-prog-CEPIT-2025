@@ -1,0 +1,28 @@
+#root {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 2rem;
+  text-align: center;
+}
+
+/* --- new container --- */
+
+.app-container {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+/* --- light theme --- */
+
+body.light {
+  background-color: #f7f1f1;
+  color: #222;
+}
+
+/* --- dark theme --- */
+
+body.dark {
+  background-color: #262222;
+  color: #ffffff;
+}

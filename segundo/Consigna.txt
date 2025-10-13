@@ -1,0 +1,1 @@
+mediante un botón, cambiamos el estilo de claro a oscuro. la tarea de ustedes es añadir el css y modificar los componentes de manera adecuada para que se aprecie el cambio de estilo de la web. El cambio debe ser apreciable. 
